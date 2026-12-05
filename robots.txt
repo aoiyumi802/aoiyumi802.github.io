@@ -1,4 +1,9 @@
 User-agent: *
 Allow: /
 
+User-agent: Googlebot-Image
+Disallow: /img/portrait.png
+Disallow: /img/portrait.webp
+Disallow: /img/ogp.jpg
+
 Sitemap: https://aoiyumi802.github.io/sitemap.xml
